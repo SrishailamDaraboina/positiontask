@@ -1,0 +1,50 @@
+.main_container{
+    height: 800px;
+    /*border:2px solid red;*/
+    gap: 5px;
+    
+}
+.child{
+    height:220px;
+   /* border: 2px solid green ;/*/
+}
+.subchild-1{
+  /*  border: 2px solid skyblue;/*/
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+    position: relative;
+    gap: 5px;
+}
+.subchild-2{
+   /* border: 2px solid skyblue;/*/
+    width: 300px;
+    height: 300px;
+     display: inline-block;
+     position: relative;
+}
+.subchild-3{
+   /* border: 2px solid skyblue;/*/
+    width: 300px;
+    height: 300px;
+     display: inline-block;
+     position: relative;
+}
+.subchild-4{
+    /*border: 2px solid skyblue;/*/
+    width: 300px;
+    height: 300px;
+     display: inline-block;
+     position: relative;
+}
+img{
+    width: 100%;
+}
+h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute ;
+    top: 0px;
+    margin: 0px;
+}
